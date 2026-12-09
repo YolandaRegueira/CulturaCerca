@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre conciertos, exposiciones, teatro y actividades culturales cerca de ti con CulturaCerca.">
+    <meta name="author" content="CulturaCerca">
+
+    <title>CulturaCerca</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+
+<body>
+
+    <!-- CABECERA Y MENÚ PRINCIPAL -->
+
+    <header>
+        <h1>CulturaCerca</h1>
+        <p>Descubre la cultura que tienes cerca</p>
+
+        <nav class="menu-principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#busqueda">Buscar eventos</a>
+            <a href="#mi-lista">Mi lista</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- INICIO -->
+
+        <section id="inicio" class="seccion-inicio">
+
+            <h2>Encuentra tu próximo evento</h2>
+
+            <p>
+                Descubre conciertos, exposiciones, teatro y mucho más.
+            </p>
+
+        </section>
+
+
+        <!-- BUSCADOR DE EVENTOS -->
+
+        <section class="seccion-busqueda" id="busqueda">
+
+            <h2>Busca tu próximo plan</h2>
+
+           <div class="filtros">
+
+    <div class="campo-filtro">
+        <label for="buscar-evento">Nombre del evento</label>
+        <input
+            type="text"
+            id="buscar-evento"
+            placeholder="¿Qué evento estás buscando?"
+        >
+    </div>
+
+    <div class="campo-filtro">
+        <label for="categoria">Categoría</label>
+        <select id="categoria">
+            <option value="">Todas las categorías</option>
+            <option value="Música">Música</option>
+            <option value="Exposición">Exposición</option>
+            <option value="Teatro">Teatro</option>
+        </select>
+    </div>
+    <div class="campo-filtro">
+    <label for="fecha">Fecha del evento</label>
+    <input type="date" id="fecha">
+</div>
+
+    <div class="campo-filtro">
+        <label for="localidad">Localidad</label>
+        <input
+            type="text"
+            id="localidad"
+            placeholder="Localidad"
+        >
+    </div>
+
+    <button id="boton-buscar">
+        Buscar eventos
+    </button>
+
+    <button id="boton-limpiar" type="button">
+        Limpiar búsqueda
+    </button>
+
+</div>
+
+        </section>
+
+
+        <!-- PRÓXIMOS EVENTOS -->
+
+        <section class="seccion-eventos">
+
+            <h2>Próximos eventos</h2>
+
+            <div class="eventos">
+
+                <!-- EVENTO 1: CONCIERTO -->
+
+                <article class="tarjeta-evento" data-fecha="2026-12-15">
+
+                    <img
+                        src="img/concierto.png"
+                        alt="Concierto de música en directo"
+                        class="imagen-evento"
+                    >
+
+                    <div class="contenido-evento">
+
+                        <span class="categoria">Música</span>
+
+                        <h3>Concierto de música en directo</h3>
+
+                        <p>Malpica de Bergantiños</p>
+
+                        <p>15 de diciembre de 2026</p>
+                        <a href="detalle.html?id=concierto" class="boton-detalle">
+    Ver detalles →
+</a>
+
+                        <button
+                            class="boton-favorito"
+                            data-id="concierto"
+                        >
+                            ♡ Añadir a mi lista
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- EVENTO 2: EXPOSICIÓN -->
+
+                <article class="tarjeta-evento" data-fecha="2026-12-18">
+
+                    <img
+                        src="img/exposicion.png"
+                        alt="Exposición de arte"
+                        class="imagen-evento"
+                    >
+
+                    <div class="contenido-evento">
+
+                        <span class="categoria">Exposición</span>
+
+                        <h3>Arte y cultura gallega</h3>
+
+                        <p>A Coruña</p>
+
+                        <p>18 de diciembre de 2026</p>
+                        <a href="detalle.html?id=exposicion" class="boton-detalle">
+    Ver detalles →
+</a>
+
+                        <button
+                            class="boton-favorito"
+                            data-id="exposicion"
+                        >
+                            ♡ Añadir a mi lista
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- EVENTO 3: TEATRO -->
+
+                <article class="tarjeta-evento" data-fecha="2026-12-20">
+
+                    <img
+                        src="img/teatro.png"
+                        alt="Representación teatral"
+                        class="imagen-evento"
+                    >
+
+                    <div class="contenido-evento">
+
+                        <span class="categoria">Teatro</span>
+
+                        <h3>Representación teatral</h3>
+
+                        <p>Carballo</p>
+
+                        <p>20 de diciembre de 2026</p>
+                        <a href="detalle.html?id=teatro" class="boton-detalle">
+    Ver detalles →
+</a>
+
+                        <button
+                            class="boton-favorito"
+                            data-id="teatro"
+                        >
+                            ♡ Añadir a mi lista
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- MENSAJE SIN RESULTADOS -->
+
+            <p id="sin-resultados" style="display: none;">
+                No se encontraron eventos. Prueba con otra búsqueda.
+            </p>
+
+        </section>
+
+
+        <!-- MI LISTA DE FAVORITOS -->
+
+        <section class="seccion-mi-lista" id="mi-lista">
+
+            <h2>Mi lista ❤️</h2>
+
+            <p>
+                Estos son los eventos que has guardado para disfrutar más adelante.
+            </p>
+
+            <div id="lista-favoritos" class="eventos">
+            </div>
+
+            <p id="lista-vacia">
+                Todavía no has guardado ningún evento en tu lista.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="pie-pagina">
+
+        <h3>CulturaCerca</h3>
+
+        <p>Descubre la cultura que tienes cerca.</p>
+
+        <p class="copyright">
+            © 2026 CulturaCerca. Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- CONEXIÓN CON JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
