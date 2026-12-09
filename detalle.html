@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulta todos los detalles de los eventos culturales de Cultura·Cerca.">
+    <meta name="author" content="Cultura·Cerca">
+
+    <title>Detalle del evento | Cultura·Cerca</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+
+    <header>
+        <h1>Cultura·Cerca</h1>
+        <p>Descubre la cultura que tienes cerca</p>
+
+        <nav class="menu-principal">
+            <a href="index.html#inicio">Inicio</a>
+            <a href="index.html#busqueda">Buscar eventos</a>
+            <a href="index.html#mi-lista">Mi lista</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- DETALLE DEL EVENTO -->
+
+        <section class="detalle-evento">
+
+            <a href="index.html" class="volver">
+                ← Volver a los eventos
+            </a>
+
+            <img
+                src="img/concierto.png"
+                alt="Imagen del evento"
+                class="imagen-detalle"
+                id="imagen-evento"
+            >
+
+            <div class="contenido-detalle">
+
+                <span class="categoria" id="categoria-evento">Música</span>
+
+                <h2 id="titulo-evento">Concierto de música en directo</h2>
+
+                <p class="descripcion-detalle" id="descripcion-evento">
+                    Disfruta de una experiencia musical en directo
+                    con artistas y grupos que llenarán de música
+                    y ambiente la localidad.
+                </p>
+
+                <div class="informacion-evento">
+
+            <p>
+                <strong>Fecha:</strong>
+                <span id="fecha-evento">15 de diciembre de 2026</span>
+            </p>
+
+            <p>
+                <strong>Localidad:</strong>
+                 <span id="localidad-evento">Malpica de Bergantiños</span>
+            </p>
+
+            <p>
+                <strong>Categoría:</strong>
+                <span id="categoria-informacion">Música</span>
+            </p>
+
+</div>
+
+               <button type="button" class="boton-favorito" id="boton-favorito-detalle">
+                     ♡ Añadir a mi lista
+                </button>
+
+            </div>
+
+        </section>
+
+<section class="seccion-reserva">
+    <h2>Reserva tu plaza</h2>
+    <p>Completa el formulario para solicitar tu reserva.</p>
+
+    <form id="formulario-reserva">
+
+        <div class="campo-filtro">
+            <label for="nombre-reserva">Nombre completo</label>
+            <input
+                type="text"
+                id="nombre-reserva"
+                required
+                placeholder="Escribe tu nombre"
+            >
+        </div>
+
+        <div class="campo-filtro">
+            <label for="email-reserva">Correo electrónico</label>
+            <input
+                type="email"
+                id="email-reserva"
+                required
+                placeholder="Escribe tu correo"
+            >
+        </div>
+
+        <div class="campo-filtro">
+            <label for="plazas-reserva">Número de plazas</label>
+            <select id="plazas-reserva" required>
+                <option value="1">1 plaza</option>
+                <option value="2">2 plazas</option>
+                <option value="3">3 plazas</option>
+                <option value="4">4 plazas</option>
+            </select>
+        </div>
+
+        <button type="submit">Confirmar reserva</button>
+
+        <p id="mensaje-reserva" role="status" aria-live="polite"></p>
+
+    </form>
+    <div class="mis-reservas">
+    <h3>Mis reservas</h3>
+    <div id="lista-reservas"></div>
+</div>
+</section>
+    </main>
+
+    <!-- CONEXIÓN CON JAVASCRIPT -->
+    <script src="detalle.js"></script>
+
+</body>
+</html>
